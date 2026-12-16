@@ -13,7 +13,7 @@ source:
   sha256: 08ac31f4193e8f433cadc53d4e3681cc39021c5846de75424a317e51d20885b1
 
 build:
-  number: 0
+  number: 1
   script:
     # force pyobjc to use conda-forge's chosen SDK
     - export CFLAGS="${CFLAGS} -isysroot ${SDKROOT:-$CONDA_BUILD_SYSROOT}"
